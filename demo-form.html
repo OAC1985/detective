@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Formulario de demostración – DETECTIVE</title>
+<style>
+  body { font-family: "Segoe UI", system-ui, sans-serif; background: #f3f2f1; margin: 0; color: #201f1e; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 16px; }
+  .banner { background: #fef3c7; color: #92400e; border-radius: 8px; padding: 10px 14px; font-size: 13px; font-weight: 600; margin-bottom: 12px; }
+  .card { background: #fff; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.12); padding: 20px; margin-bottom: 12px; }
+  h1 { font-size: 22px; margin: 0 0 6px; color: #0b2545; }
+  .q { font-weight: 600; margin-bottom: 8px; }
+  label { display: block; padding: 6px 0; }
+  textarea, input[type=text] { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #c8c6c4; border-radius: 4px; font: inherit; }
+  button { background: #0b2545; color: #fff; border: 0; border-radius: 6px; padding: 10px 22px; font-weight: 600; font-size: 15px; cursor: pointer; }
+  .ok { display: none; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="banner">Formulario de DEMOSTRACIÓN incluido en DETECTIVE. No es Microsoft Forms y no envía datos a ningún servidor.</div>
+  <form id="f">
+    <div class="card"><h1>Evaluación de demostración</h1><div>Responda las preguntas. Pruebe cambiar de pestaña o de aplicación para ver cómo DETECTIVE registra las salidas.</div></div>
+    <div class="card">
+      <div class="q">1. Cuando el precio de un bien normal sube, ceteris paribus, la cantidad demandada:</div>
+      <label><input type="radio" name="q1" value="a" /> Aumenta</label>
+      <label><input type="radio" name="q1" value="b" /> Disminuye</label>
+      <label><input type="radio" name="q1" value="c" /> No cambia</label>
+    </div>
+    <div class="card">
+      <div class="q">2. Un bien cuya demanda aumenta cuando aumenta el ingreso se denomina:</div>
+      <label><input type="radio" name="q2" value="a" /> Bien inferior</label>
+      <label><input type="radio" name="q2" value="b" /> Bien normal</label>
+      <label><input type="radio" name="q2" value="c" /> Bien Giffen</label>
+    </div>
+    <div class="card">
+      <div class="q">3. Explique brevemente qué es el costo de oportunidad.</div>
+      <textarea rows="4" name="q3"></textarea>
+    </div>
+    <div class="card">
+      <div class="q">4. Código de cierre de DETECTIVE (lo verá al finalizar; opcional en la demo).</div>
+      <input type="text" name="q4" />
+    </div>
+    <button type="submit">Enviar</button>
+  </form>
+  <div class="card ok" id="ok"><h1>¡Respuesta registrada! (demostración)</h1><p>Ahora vuelva a DETECTIVE y pulse <b>Finalizar</b>.</p></div>
+</div>
+<script>
+  document.getElementById('f').addEventListener('submit', function (e) {
+    e.preventDefault();
+    this.style.display = 'none';
+    document.getElementById('ok').style.display = 'block';
+  });
+</script>
+</body>
+</html>
